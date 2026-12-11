@@ -3,7 +3,7 @@
 
 package:
   name: r-getpass
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 15dbebf8b46814e6e4cf9affb83439b253477900b1159d6f0c3a919fc44e1828
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
